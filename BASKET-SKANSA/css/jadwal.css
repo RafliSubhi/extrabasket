@@ -1,0 +1,7 @@
+/* KALENDER */
+.calendar {
+    margin: 20px;
+}
+.bg-warning {
+    background-color: #ffc107 !important; /* Warna untuk menandai jadwal */
+}
